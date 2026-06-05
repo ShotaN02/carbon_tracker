@@ -1,0 +1,20 @@
+
+name: carbon_tracker_full
+description: Carbon Tracker Flutter App
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  firebase_core: ^4.9.0
+  cloud_firestore: ^6.4.1
+  intl: ^0.20.2
+  flutter:
+    sdk: flutter
+  firebase_auth: ^6.5.1
+
+flutter:
+  uses-material-design: true
